@@ -1,0 +1,434 @@
+/*
+31 July 2025
+===========================
+CONTENTS:
+
+01 Sensible defaults
+02 Typography
+03 Non-semantic
+04 Navbar
+05 Single-Page Sections
+06 Footer
+===========================
+*/
+
+/* ---------------------------------------------------------------------------------------------------------- 
+01 Sensible defaults ----------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------- */
+
+body {
+	background:#ffffff;
+	color: #312A1E;
+	font-weight: normal; /* reset default browser weight for our webfonts */
+	font-family: "Raleway", sans-serif;
+	font-optical-sizing: auto;
+	font-style: normal;
+	padding-top: 60px; /* 60px to make the container go all the way to the bottom of the topbar */
+}
+
+div, article, section, header, footer, nav, li {
+	position:relative;
+}
+
+img {
+	vertical-align: initial;
+}
+
+.group:after {
+	display:block;
+	height:0;
+	clear:both;
+	content:".";
+	visibility:hidden; /* For clearing */
+}
+
+
+::-moz-selection {
+background:#6DC4DA;
+color:#0B2545;
+}
+::selection {
+background:#6DC4DA;
+color:#0B2545;
+}
+
+/* ---------------------------------------------------------------------------------------------------------- 
+02 Typography -----------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------- */
+/*
+
+14 / 16	= 		0.875em 		(14px equivalent)
+16 / 16	= 		1em 			(16px equivalent)
+18 / 16 = 		1.125em 		(18px equivalent)
+21 / 16 = 		1.3125em 		(21px equivalent)
+24 / 16 = 		1.5em 			(24px equivalent)
+30 / 16 = 		1.875em 		(30px equivalent)
+
+*/
+
+
+
+p {
+	font-size: 1rem; /* 16px */
+	line-height: 1.5; /* 24px */
+	margin: 0 0 1.5rem 0;
+}
+ul, ol {
+	font-size: 1rem; /* 16px */
+	line-height: 1.5; /* 24px */
+	margin: 0 0 1.5rem 0;
+}
+body, input, textarea {
+}
+a:link, a:visited {
+	color: #134074;
+}
+a:hover, a:active {
+	color: #6DC4DA;
+	text-decoration: underline;
+}
+h1, h2, h3, h4, h5, h6 {
+	font-weight: 700; /* reset default browser weight for our webfonts */
+}
+h1 {
+	font-size: 1.5em; /* 24px */
+	line-height: 1; /* 24px */
+	margin-top: 1.42em;
+	margin-bottom: 0em;
+}
+h2 {
+	font-size: 1.3125em; /* 21px */
+	line-height: 1.1429; /* 24px */
+	margin-top: 1.1429em;
+	margin-bottom: 0em;
+}
+h3 {
+	font-size: 1.125em; /* 18px */
+	line-height: 1.3333; /* 24px */
+	margin-top: 1.3333em;
+	margin-bottom: 0em;
+}
+h4 {
+	font-size: 1em; /* 16px */
+	line-height: 1.5; /* 24px */
+	margin-top: 1.5em;
+	margin-bottom: 0em;
+}
+h5 {
+	font-size: 0.875em; /* 14px */
+	line-height: 1.7143; /* 24px */
+	margin-top: 1.7143em;
+	margin-bottom: 0em;
+}
+strong {
+	font-weight:normal;
+}
+small {
+	font-size: 0.75em; /* 12px */
+	line-height: 2; /* 24px */
+	margin-top: 2em;
+	margin-bottom: 0em;
+}
+em {
+	font-style: normal;
+}
+.muted {
+	color: #A5A5A2;
+}
+.impressed {
+	text-shadow:
+ -1px -1px 0 rgba(0, 0, 0, 0.5), /* shadow */  1px 1px 0 rgba(255, 255, 255, 0.9); /* highlight */
+}
+.more-link {
+	font-size: .875em; /* 14px */
+	margin-top: 1.5em;
+}
+.more-link:link, .more-link:visited {
+	color: #f0bf00;
+	text-transform: uppercase;
+}
+
+/* ---------------------------------------------------------------------------------------------------------- 
+03 Non-semantic ------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------- */
+/* New Image Replacement Hack */
+
+.hide-text {
+	text-indent: 100%;
+	white-space: nowrap;
+	overflow: hidden;
+	font-size: 1em;
+}
+.alignright {
+	text-align: right;
+}
+.alignleft {
+	text-align: left;
+}
+.aligncenter {
+	text-align: center;
+}
+.medium {
+	font-weight: normal;
+}
+/* ---------------------------------------------------------------------------------------------------------- 
+04 Navbar ------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------- */
+
+.navbar-fixed-top .container {
+/* Uncomment to make nav expand full width */
+ /*	width: auto; */
+}
+.navbar {
+    opacity: 0.9;
+	}
+.navbar .brand {
+	margin-left:0;
+	padding: 0;
+	margin-top: .5rem;
+}
+.navbar .brand a {
+	padding: 0;
+	color: #fff;
+	font-size: 1.75em;
+	margin-left: 0;
+	font-weight: normal;
+}
+.navbar .brand a:hover {
+	text-decoration: none;
+	color:#6DC4DA;
+ transition: color .15s linear;
+ -webkit-transition: color .15s linear;
+ -moz-transition: color .15s linear;
+}
+.navbar .brand a:focus {
+	outline: none;
+}
+
+.navbar-inverse .navbar-inner {
+	background-repeat: repeat;
+	background-color: #13315C;
+}
+
+#menu-main {
+	margin-top: 1.125em;
+}
+ul#menu-main > li > a {
+	font-weight: normal;
+	font-size: 1em;
+	color: #fff;
+}
+ul#menu-main > li > a:hover {
+	background: #6DC4DA;
+	color: #000;
+	padding: 8px 16px;
+	border-radius: 3px;
+	-webkit-border-radius: 3px;
+	-moz-border-radius: 3px;
+}
+.navbar-inverse .brand, .navbar-inverse .nav > li > a {
+	text-shadow: none;
+}
+/* ---------------------------------------------------------------------------------------------------------- 
+05 Single-Page Sections ------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------- */
+#streetview img { max-width: none;}
+
+#headerwrap {
+	width: 100%;
+	-webkit-background-size: cover;
+	-moz-background-size: cover;
+	-o-background-size: cover;
+	background-size: cover;
+	min-height: 550px;
+	margin-top: -60px;
+	padding-top: 160px;
+	
+	@media (max-width: 979px) {
+		padding-top: 60px;
+	}
+}
+#headerwrap h1 {	
+	color:#134074;
+	font-size: 5em;
+	margin: 1em 0;
+	text-align: left;
+}
+#headerwrap h2 {
+	
+	font-size: 1.5em;
+	font-weight: normal;
+	margin: 0.5em 0;
+	text-align: left;
+	color:#134074;
+}
+#headerwrap h1 span {
+	color:#6DC4DA;
+}
+
+/*========== Social Icons ==========*/
+ul.icon {
+	font-size:54px;
+	margin:1em 0 0.5em 0;
+}
+ul.icon li {
+	display:inline-block;
+	-webkit-transition: all 0.3s linear;
+	-moz-transition: all 0.3s linear;
+	-o-transition: all 0.3s linear;
+	transition: all 0.3s linear;
+}
+ul.icon li:hover {
+	opacity:0.7;
+}
+section.single-page {
+	padding: 4.75em 0; /* 76px */
+}
+section.single-page h1 {
+	text-align: center;
+	margin-bottom: 2em; /* 72px */
+	font-size: 2.25em; /* 36px */
+}
+#feature {
+	background: #CDC392;
+	padding: 4.5rem 0;
+	
+	@media (max-width: 979px) {
+		padding: 2.5rem 0;
+	}
+}
+
+#feature article p {
+	font-size: 1.5rem;
+	margin-bottom: 0;
+	line-height: 1.5;
+	color: #134074;
+	text-align: left;
+	padding: 0 1rem;
+}
+#feature article small{
+	text-transform: uppercase;
+	font-size: 0.875rem;
+}
+.text-right{
+	text-align: right !important;
+}
+
+section#feature .align {
+	text-align:center;
+	margin-top:10px;
+	font-size:6em;
+	color:#fff;
+	margin-bottom:30px;
+}
+
+
+/* Services */
+
+section#services {
+	padding-bottom: 9.5em;
+}
+#services h1 {
+	font-size: 3em;
+	margin-bottom: 1em;
+	margin-top: 0.5em;
+	color:#134074;
+}
+section#services p {
+	margin-bottom: 15px;
+	margin-top: 10px;
+	text-align:center;
+	margin:2rem;
+	font-size: 1rem;;
+}
+section#services .align {
+	text-align:center;
+	margin-top:10px;
+	font-size: 6em;
+	color:#6DC4DA;
+}
+section#services .align .sev_icon {
+	text-align:center;
+	margin:10px 0 20px 0;
+	font-size: 0.6em;
+	color:#6DC4DA;
+}
+section#services .span3 {
+	background:#f2f2f2;
+	border-radius: 8px;
+	padding: 1.5rem 0;
+	margin-bottom: 1.5rem;
+}
+
+/* Testimonials */
+
+#testimonials{
+	background-color: #DEF2F7;
+}
+
+.image-holder{
+	text-align: center;
+	@media (max-width: 979px) {
+		text-align: left;
+	}
+}
+.image-holder img{
+	max-width: 250px;
+	
+	@media (max-width: 979px) {
+		max-width: 200px;
+	}
+}
+
+.mega p {
+	padding: 0 1rem;
+	font-size: 1.75rem;
+	line-height: 1.5;
+	text-align: left;
+	font-weight: 600;
+	color:#312A1E;
+}
+.mega .cite {
+	font-size: 22px;
+	text-align: left;
+	font-weight:300;
+}
+
+/* ---------------------------------------------------------------------------------------------------------- 
+06 Footer ------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------- */
+
+#map-wrapper {
+	margin-top: 20px;
+}
+footer {
+	text-align: center;
+	color: #1a1a1a;
+}
+footer p {
+	margin-top: -130px;
+}
+
+
+/* ---------------------------------------------------------------------------------------------------------- 
+06 mobile responsive ------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------- */
+@media (max-width: 979px) {
+
+	.navbar span.brand{
+		margin-left: -1rem;
+	}
+
+	#headerwrap h1{
+		font-size: 3rem;
+	}
+	#headerwrap h2 {
+		font-size: 1.125rem;
+	}
+	section#services{
+		padding-bottom: 1rem;
+	}
+	.mega p{
+		font-size: 1.25rem;
+	}
+}
